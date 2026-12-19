@@ -16,7 +16,6 @@
 	"description": "Download and use community-made icons in GD!",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3",
-		"hiimjustin000.more_icons": ">=v3.0.0",
 		"geode.texture-loader": ">=1.10.0"
 	},
 	"settings": {
